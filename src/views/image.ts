@@ -1,4 +1,4 @@
-import Image from '@models/Image'
+import Image from '../app/models/Image'
 
 export function renderImage (image: Image) : Image {
   const { id, name, type, filename, size, url, createdAt, updatedAt } = image
