@@ -11,7 +11,7 @@ const errorHandler: ErrorRequestHandler = (error, req, res, next) => {
     const errors: ValidationErrors = {}
 
     error.inner.forEach(err => {
-      errors[err.path] = err.errors
+      if (err.path) errors[err.path] = err.errors
     })
 
     return res.status(400).json({ message: 'Validation fails', errors })

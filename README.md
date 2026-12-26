@@ -130,3 +130,9 @@ $ yarn dev
             "image not found"
 
 > By Joandysson Gama
+
+## Updated dependency setup
+
+Requires Node.js 20.19+ and npm. Run `npm ci`, `npm run build`, then `npm start`. Local development uses `npm run dev`. The test command is `npm test`. AWS SDK v3 uses the normal region and credential provider chain; configure the region and credentials in your environment, not in source code.
+
+TypeORM now uses the `TYPEORM_HOST`, `TYPEORM_PORT`, `TYPEORM_USERNAME`, `TYPEORM_PASSWORD`, `TYPEORM_DATABASE`, `TYPEORM_SYNCHRONIZE` and `TYPEORM_LOGGING` environment variables. Use `npm run typeorm -- migration:run` against your configured database.

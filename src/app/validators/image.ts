@@ -1,4 +1,4 @@
-import Image from '@models/Image'
+import Image from '../models/Image'
 import * as Yup from 'yup'
 
 export async function validStore (image: Image) {
